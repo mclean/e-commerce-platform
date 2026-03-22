@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+/*
+ * Dark commerce theme
+ * Primary: Indigo (action buttons, links, accents)
+ * Surface: Zinc-900/950 (cards, backgrounds)
+ * Text: Zinc-100/400 (headings/body)
+ */
+
+@theme {
+  --color-brand-50: oklch(0.97 0.02 265);
+  --color-brand-100: oklch(0.93 0.04 265);
+  --color-brand-200: oklch(0.87 0.07 265);
+  --color-brand-300: oklch(0.78 0.11 265);
+  --color-brand-400: oklch(0.68 0.16 265);
+  --color-brand-500: oklch(0.59 0.2 265);
+  --color-brand-600: oklch(0.52 0.21 265);
+  --color-brand-700: oklch(0.45 0.19 265);
+  --color-brand-800: oklch(0.38 0.16 265);
+  --color-brand-900: oklch(0.32 0.12 265);
+
+  --color-surface-primary: oklch(0.13 0.004 285);
+  --color-surface-secondary: oklch(0.17 0.005 285);
+  --color-surface-elevated: oklch(0.21 0.006 285);
+}
+
+/* Base styles for the dark commerce theme */
+body {
+  background-color: var(--color-surface-primary);
+  color: oklch(0.87 0.006 285);
+}
+
+/* Custom scrollbar for webkit browsers */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: oklch(0.35 0.005 285);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: oklch(0.45 0.005 285);
+}
+
+/* Smooth transitions for interactive elements */
+a,
+button {
+  transition-property: color, background-color, border-color, opacity, transform;
+  transition-timing-function: ease-in-out;
+  transition-duration: 150ms;
+}
+
+/* Focus ring for accessibility */
+:focus-visible {
+  outline: 2px solid var(--color-brand-500);
+  outline-offset: 2px;
+}
